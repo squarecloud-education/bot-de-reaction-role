@@ -72,7 +72,7 @@ Use `/rr create` para criar a mensagem e `/rr add` para ligar um emoji a um carg
 ## 💻 Rodando no seu computador
 
 1. Instale as dependências: `pip install -r requirements.txt`
-2. Preencha o `TOKEN` no arquivo `.env`.
+2. Copie o arquivo `.env.example` para `.env` e preencha o `TOKEN`. O `.env` fica fora do Git: nunca publique o seu token.
 3. Rode o bot: `python main.py`
 
 Requer Python 3.10 ou mais recente.
